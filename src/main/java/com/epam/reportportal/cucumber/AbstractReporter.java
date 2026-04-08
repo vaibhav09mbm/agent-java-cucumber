@@ -76,25 +76,7 @@ import static org.apache.commons.lang3.StringUtils.isNotBlank;
  * @author Andrei Varabyeu
  * @author Vadzim Hushchanskou
  */
-public abstract class AbstractReporter implements Formatter, Reporter {
-
-	private static final Logger LOGGER = LoggerFactory.getLogger(AbstractReporter.class);
-	private static final String AGENT_PROPERTIES_FILE = "agent.properties";
-	private static final String STEP_DEFINITION_FIELD_NAME = "stepDefinition";
-	private static final String GET_LOCATION_METHOD_NAME = "getLocation";
-	private static final String METHOD_OPENING_BRACKET = "(";
-	private static final String DOCSTRING_DECORATOR = "\n\"\"\"\n";
-	private static final String ERROR_FORMAT = "Error:\n%s";
-
-	public static final TestItemTree ITEM_TREE = new TestItemTree();
-	private static volatile ReportPortal REPORT_PORTAL = ReportPortal.builder().build();
-
-	protected static final String COLON_INFIX = ": ";
-	protected static final String SKIPPED_ISSUE_KEY = "skippedIssue";
-
-	protected final ThreadLocal<RunningContext.FeatureContext> currentFeatureContext = new ThreadLocal<>();
-	protected final ThreadLocal<RunningContext.ScenarioContext> currentScenarioContext = new ThreadLocal<>();
-
+public a
 	/**
 	 * This map uses to record the description of the scenario and the step to append the error to the description.
 	 */
